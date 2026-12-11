@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fraud Prevention and Account Takeover Protection - FaceOnLive SDK</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Fraud Prevention and Account Takeover Protection</h1>
+    <p>Step up authentication with a face check when a login or payment looks risky.</p>
+    <video id="camera" autoplay playsinline muted></video>
+      <canvas id="snapshot" hidden></canvas>
+      <div class="actions">
+        <button id="capture" type="button">Start check</button>
+      </div>
+      <p id="status" role="status"></p>
+      <pre id="result" hidden></pre>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
